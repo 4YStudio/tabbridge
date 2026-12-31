@@ -50,7 +50,7 @@
 ### 方式一：直接运行源码
 
 ```bash
-git clone https://github.com/<you>/tabbridge.git
+git clone https://github.com/4YStudio/tabbridge.git
 cd tabbridge
 
 # 可选：安装为命令（用户级）
