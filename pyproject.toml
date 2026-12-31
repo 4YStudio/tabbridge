@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tabbridge"
+version = "0.11.0"
+description = "Control an Android tablet over ADB as an external keyboard/mouse target"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "Apache-2.0" }
+dependencies = []
+
+[project.scripts]
+tabbridge = "tabbridge.cli:main"
+
+[tool.setuptools]
+packages = ["tabbridge"]
+
+[tool.setuptools.package-data]
+tabbridge = ["data/scrcpy-server", "data/tabbridge.svg", "data/gnirehtet/*"]

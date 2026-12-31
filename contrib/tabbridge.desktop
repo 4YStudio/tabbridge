@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=TabBridge 托盘
+Name[en]=TabBridge Tray
+Comment=把 Android 平板当外置键鼠（托盘后台运行 + 图形设置界面）
+Comment[en]=Use an Android tablet as an external keyboard/mouse (tray + settings)
+Exec=/usr/bin/tabbridge-tray
+Icon=tabbridge
+Terminal=false
+Categories=Utility;Settings;
+Keywords=adb;tablet;keyboard;mouse;uhid;tabbridge;
+StartupNotify=false

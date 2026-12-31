@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+build/
+*.egg-info/
+
+# Tauri desktop client
+desktop/node_modules/
+desktop/dist/
+desktop/src-tauri/target/
+desktop/src-tauri/gen/
+desktop/pnpm-debug.log*
+.DS_Store

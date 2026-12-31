@@ -1,0 +1,34 @@
+TabBridge
+=========
+
+TabBridge is an input-bridging tool that controls an Android device as if a
+physical USB keyboard and mouse were attached to it. It uses ADB and the
+scrcpy server (control-only mode, no video or audio).
+
+This project includes code and protocol definitions derived from scrcpy:
+
+  scrcpy - https://github.com/Genymobile/scrcpy
+  Copyright (C) 2018 Genymobile
+  Licensed under the Apache License, Version 2.0
+
+Specifically derived from scrcpy:
+  - HID mouse/keyboard report descriptors and report layout
+    (app/src/hid/hid_mouse.c, app/src/hid/hid_keyboard.c)
+  - scrcpy control protocol message layouts and message type numbers
+    (app/src/control_msg.c, server/.../control/ControlMessageReader.java)
+  - The scrcpy server launch parameters and ADB tunnel conventions
+    (app/src/server.c, app/src/adb/adb_tunnel.c)
+
+The bundled android/scrcpy-server is an unmodified build of scrcpy 5.1's
+server module, built from the scrcpy source tree. See LICENSE for the
+Apache License 2.0 text.
+
+Gnirehtet (reverse tethering helper, bundled under tabbridge/data/gnirehtet/):
+
+  gnirehtet - https://github.com/Genymobile/gnirehtet
+  Copyright (C) 2017 Genymobile
+  Licensed under the Apache License, Version 2.0
+
+The bundled gnirehtet binary (v2.5.1, linux64) and gnirehtet.apk are unmodified
+copies from the official release archive. They are used only when the optional
+"USB 网络共享 (Gnirehtet)" feature is enabled.
